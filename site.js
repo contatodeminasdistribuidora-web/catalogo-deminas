@@ -87,3 +87,12 @@
     document.querySelectorAll('section:not(.slider):not(.cmtabs) .wrap > *').forEach(el => { el.classList.add('rv'); io.observe(el); });
   }
 })();
+
+/* Foto que ainda não foi enviada ao site: esconde o quadro em vez de mostrar imagem quebrada */
+document.addEventListener('error', function (e) {
+  var el = e.target;
+  if (el && el.tagName === 'IMG') {
+    var box = el.closest('figure') || el;
+    box.style.display = 'none';
+  }
+}, true);
