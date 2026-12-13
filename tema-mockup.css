@@ -1,5 +1,5 @@
 /* De Minas — tema "app" (sobrescreve o CSS do congelados.html). Carregar DEPOIS do <style>. */
-:root{--cream:#fbf5ea;--cream2:#f3e7d0;--card:#fffdf8;--line:#ead9b8;--red:#7a1020;--red-d:#5a0a16;--brown:#3b0a10;--brown2:#6a2a30;--gold:#b8860b;--gold-d:#8a6006;--gold-l:#e9c46a}
+:root{--cream:#fbf5ea;--cream2:#f3e7d0;--card:#fffdf8;--line:#ead9b8;--red:#7a1f2b;--red-d:#5a0a16;--brown:#2a1810;--brown2:#6a2a30;--gold:#b8860b;--gold-d:#8a6006;--gold-l:#e9c46a}
 body{padding-bottom:150px;background:var(--cream)}
 .hero{display:none}
 
@@ -8,18 +8,18 @@ body{padding-bottom:150px;background:var(--cream)}
 .topbar img{height:62px;width:auto;margin:0 auto;display:block}
 .ib{position:relative;width:44px;height:44px;border:0;background:transparent;color:var(--red);display:grid;place-items:center;border-radius:50%}
 .ib svg{width:28px;height:28px}
-.bdg{position:absolute;top:2px;right:0;min-width:20px;height:20px;border-radius:10px;background:var(--red);color:#fff;font:800 12px/20px 'Nunito Sans',sans-serif;text-align:center;padding:0 5px}
+.bdg{position:absolute;top:2px;right:0;min-width:20px;height:20px;border-radius:10px;background:var(--red);color:#fff;font:800 12px/20px 'Alegreya Sans',sans-serif;text-align:center;padding:0 5px}
 .bdg:empty,.bdg[data-n="0"]{display:none}
 
 /* banner principal */
 .banner{max-width:1100px;margin:0 auto;padding:10px 16px 0}
-.banner .in{border-radius:18px;padding:26px 22px;min-height:210px;color:#fff;background:linear-gradient(90deg,#3b0a10 38%,#3b0a1080),#3b0a10 center/cover;display:flex;flex-direction:column;justify-content:center;gap:10px}
-.banner h1{margin:0;font:italic 600 30px/1.1 'Fraunces',Georgia,serif;max-width:12ch}
+.banner .in{border-radius:18px;padding:26px 22px;min-height:210px;color:#fff;background:linear-gradient(90deg,#2a1810 38%,#2a181080),#2a1810 center/cover;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.banner h1{margin:0;font:800 32px/1.05 'Alegreya',Georgia,serif;max-width:12ch}
 .banner p{margin:0;font-size:15px;max-width:26ch;opacity:.92}
-.banner .go{align-self:flex-start;border:1.5px solid var(--gold-l);background:#7a1020cc;color:#fff;border-radius:999px;height:42px;padding:0 20px;font-weight:800;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.banner .go{align-self:flex-start;border:1.5px solid var(--gold-l);background:#7a1f2bcc;color:#fff;border-radius:999px;height:42px;padding:0 20px;font-weight:800;font-size:13px;letter-spacing:0;text-transform:none}
 
 /* busca + categorias (ícones redondos) */
-#stick{background:var(--cream);box-shadow:0 2px 10px #3b0a1016}
+#stick{background:var(--cream);box-shadow:0 2px 10px #2a181016}
 .search input{background:#fff;border:1.5px solid var(--line);color:var(--ink)}
 .search svg{color:var(--red)}
 .chips{gap:6px;padding:8px 12px 12px}
@@ -30,26 +30,26 @@ body{padding-bottom:150px;background:var(--cream)}
 
 /* faixa de combos */
 .promo{max-width:1100px;margin:14px auto 0;padding:0 16px}
-.promo .in{border-radius:16px;background:linear-gradient(100deg,#4a0b13,#6b1220);color:#fff;padding:18px 20px;display:flex;flex-direction:column;gap:8px}
-.promo b{font:800 12px 'Nunito Sans',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-l)}
-.promo span{font:600 21px/1.2 'Fraunces',Georgia,serif;max-width:20ch}
+.promo .in{border-radius:16px;background:linear-gradient(100deg,#2a1810,#3d2418);color:#fff;padding:18px 20px;display:flex;flex-direction:column;gap:8px}
+.promo b{font:700 16px 'Alegreya Sans',sans-serif;letter-spacing:0;text-transform:none;color:var(--gold-l)}
+.promo span{font:800 24px/1.15 'Alegreya',Georgia,serif;max-width:20ch}
 .promo button{align-self:flex-start;border:1.5px solid var(--gold-l);background:transparent;color:var(--gold-l);border-radius:999px;height:38px;padding:0 18px;font-weight:800;font-size:13px}
 
 /* títulos de seção */
 section.cat>h2{font-size:24px;color:var(--brown)}
 section.cat>h2 svg{display:none}
-.grp{color:var(--brown);font:700 20px 'Fraunces',Georgia,serif;letter-spacing:0;text-transform:none}
+.grp{color:var(--brown);font:700 20px 'Alegreya',Georgia,serif;letter-spacing:0;text-transform:none}
 .grp::after{background:var(--line)}
 
 /* cards verticais */
 .grid{grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:12px}
-.card{flex-direction:column;padding:0;gap:0;overflow:hidden;position:relative;border-radius:14px;box-shadow:0 2px 8px #3b0a1014}
+.card{flex-direction:column;padding:0;gap:0;overflow:hidden;position:relative;border-radius:14px;box-shadow:0 2px 8px #2a181014}
 .ph{width:100%;height:auto;aspect-ratio:4/3;border-radius:0}
 .cbody{width:100%;padding:10px 12px 12px}
 .nm{font-size:16px;margin:0 0 4px}
 .cod{display:none}
 .frz{font-size:11.5px;color:var(--muted);margin:0 0 6px}
-.tagb{position:absolute;top:8px;left:8px;z-index:2;background:var(--red);color:#fff;border-radius:999px;font:800 10.5px/1 'Nunito Sans',sans-serif;letter-spacing:.05em;text-transform:uppercase;padding:6px 10px;max-width:70%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tagb{position:absolute;top:8px;left:8px;z-index:2;background:var(--red);color:#fff;border-radius:999px;font:800 10.5px/1 'Alegreya Sans',sans-serif;letter-spacing:.05em;text-transform:uppercase;padding:6px 10px;max-width:70%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .fav{position:absolute;top:6px;right:6px;z-index:2;width:34px;height:34px;border:0;border-radius:50%;background:#fffc;color:var(--red);display:grid;place-items:center}
 .fav svg{width:20px;height:20px}
 .fav[aria-pressed="true"] svg{fill:var(--red)}
@@ -67,7 +67,7 @@ section.cat>h2 svg{display:none}
 .cartbar{bottom:calc(76px + env(safe-area-inset-bottom));background:var(--red)}
 .btn.gold{background:var(--gold-l);color:var(--brown)}
 .tabs{position:fixed;left:0;right:0;bottom:0;z-index:45;background:#fffdf8;border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
-.tabs a,.tabs button{position:relative;flex:1;max-width:120px;border:0;background:transparent;color:var(--muted);font:700 11.5px 'Nunito Sans',sans-serif;display:flex;flex-direction:column;align-items:center;gap:2px;padding:4px 0;text-decoration:none}
+.tabs a,.tabs button{position:relative;flex:1;max-width:120px;border:0;background:transparent;color:var(--muted);font:700 11.5px 'Alegreya Sans',sans-serif;display:flex;flex-direction:column;align-items:center;gap:2px;padding:4px 0;text-decoration:none}
 .tabs svg{width:26px;height:26px}
 .tabs .on{color:var(--red)}
 .tabs .bdg{top:-2px;right:calc(50% - 22px)}
@@ -79,14 +79,14 @@ footer{background:var(--brown)}
 
 /* ===== v3: ícones por categoria + banners com foto nítida ===== */
 .chip::before{display:none!important}
-.chip .ico{width:60px;height:60px;border-radius:50%;background:#fff;border:1px solid var(--line);color:var(--red);display:grid;place-items:center;box-shadow:0 2px 6px #3b0a1010}
+.chip .ico{width:60px;height:60px;border-radius:50%;background:#fff;border:1px solid var(--line);color:var(--red);display:grid;place-items:center;box-shadow:0 2px 6px #2a181010}
 .chip .ico svg{width:28px;height:28px}
 .chip[aria-current="true"] .ico{background:var(--red);border-color:var(--red);color:#fff}
 .chip[aria-current="true"]{color:var(--red)}
 .chips{gap:10px}
-.banner .in,.promo .in{background-color:#3b0a10;background-repeat:no-repeat;background-size:auto,cover;background-position:0 0,right center}
+.banner .in,.promo .in{background-color:#2a1810;background-repeat:no-repeat;background-size:auto,cover;background-position:0 0,right center}
 .banner .in{min-height:230px}
-.promo .in{min-height:150px;background-image:linear-gradient(90deg,#4a0b13 0%,#4a0b13ee 35%,#4a0b1300 85%)}
+.promo .in{min-height:150px;background-image:linear-gradient(90deg,#2a1810 0%,#2a1810ee 35%,#2a181000 85%)}
 .promo span{max-width:16ch}
 @media (min-width:700px){.banner .in{min-height:300px;padding:40px}.banner h1{font-size:44px}.promo .in{min-height:180px;padding:28px 32px}}
 
@@ -110,14 +110,14 @@ footer{background:var(--brown)}
   max-width: 300px;
   scroll-snap-align: start;
 }
-.cnav{position:absolute;top:34%;z-index:3;width:40px;height:40px;border-radius:50%;border:0;background:#fffdf8;color:var(--red);box-shadow:0 2px 10px #3b0a1033;display:none;place-items:center}
+.cnav{position:absolute;top:34%;z-index:3;width:40px;height:40px;border-radius:50%;border:0;background:#fffdf8;color:var(--red);box-shadow:0 2px 10px #2a181033;display:none;place-items:center}
 .cnav svg{width:20px;height:20px}
 .cnav.prev{left:-6px}.cnav.next{right:-6px}
 .car.at-start .prev,.car.at-end .next{display:none!important}
 @media (hover:hover) and (min-width:700px){.cnav{display:grid}}
 
 /* marcas dos congelados: iniciais no círculo */
-.chip .ico.mono{font:800 19px 'Fraunces',Georgia,serif;letter-spacing:.02em}
+.chip .ico.mono{font:800 19px 'Alegreya',Georgia,serif;letter-spacing:.02em}
 
 /* CORREÇÃO DOS BOTÕES DE FIDELIDADE NO PC */
 #btnRepeat, #btnFavs {
@@ -146,8 +146,8 @@ footer{background:var(--brown)}
 /* ===== rodapé novo ===== */
 footer.rodape{background:var(--brown);color:#f7ead2;padding:30px 18px 24px;border-top:4px solid var(--gold-l);text-align:left;margin-top:30px}
 footer.rodape .marca{text-align:center}
-footer.rodape .marca b{display:block;font:800 26px 'Nunito Sans',sans-serif;letter-spacing:.06em;text-transform:uppercase}
-footer.rodape .marca span{display:block;margin-top:2px;font:700 11px 'Nunito Sans',sans-serif;letter-spacing:.32em;color:#e08a4a;text-transform:uppercase}
+footer.rodape .marca b{display:block;font:800 26px 'Alegreya Sans',sans-serif;letter-spacing:.06em;text-transform:uppercase}
+footer.rodape .marca span{display:block;margin-top:2px;font:700 11px 'Alegreya Sans',sans-serif;letter-spacing:.32em;color:#e08a4a;text-transform:uppercase}
 footer.rodape .marca em{display:block;margin-top:10px;font-style:normal;font-size:13px;color:var(--gold-l)}
 footer.rodape .cta{display:flex;align-items:center;justify-content:center;gap:10px;max-width:520px;margin:20px auto 6px;height:52px;border-radius:14px;background:#118c4f;color:#fff;font-weight:800;font-size:16px;text-decoration:none}
 footer.rodape .cta svg{width:22px;height:22px;fill:#fff}
@@ -155,7 +155,7 @@ footer.rodape .cta2{display:flex;align-items:center;justify-content:center;max-w
 footer.rodape .wanum{text-align:center;margin:0 0 16px;font-size:13px;color:#d9c7a0}
 footer.rodape .grade{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:760px;margin:0 auto}
 footer.rodape .cartao{background:#ffffff0f;border:1px solid #e9c46a59;border-radius:14px;padding:12px 12px 13px}
-footer.rodape .cartao h4{margin:6px 0 4px;font:800 13px 'Nunito Sans',sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--gold-l)}
+footer.rodape .cartao h4{margin:6px 0 4px;font:800 13px 'Alegreya Sans',sans-serif;letter-spacing:0;text-transform:none;color:var(--gold-l)}
 footer.rodape .cartao p{margin:0;font-size:13.5px;line-height:1.4}
 footer.rodape .cartao svg{width:22px;height:22px;stroke:var(--gold-l);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 footer.rodape .cartao a{color:#f7ead2;text-underline-offset:3px}
@@ -177,46 +177,46 @@ section.cat,.grp{scroll-margin-top:calc(var(--stickh,120px) + var(--tbh))}
 /* ===== menu lateral (três traços) ===== */
 .drawer{position:fixed;inset:0;z-index:80}
 .drawer[hidden]{display:none}
-.dr-back{position:absolute;inset:0;background:#3b0a1099;opacity:0;transition:opacity .2s}
-.dr-panel{position:absolute;left:0;top:0;bottom:0;width:min(84vw,320px);background:var(--cream);transform:translateX(-100%);transition:transform .2s;padding:16px 16px calc(20px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:8px;overflow:auto;box-shadow:4px 0 24px #3b0a1033}
+.dr-back{position:absolute;inset:0;background:#2a181099;opacity:0;transition:opacity .2s}
+.dr-panel{position:absolute;left:0;top:0;bottom:0;width:min(84vw,320px);background:var(--cream);transform:translateX(-100%);transition:transform .2s;padding:16px 16px calc(20px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:8px;overflow:auto;box-shadow:4px 0 24px #2a181033}
 .drawer.on .dr-back{opacity:1}.drawer.on .dr-panel{transform:none}
-.dr-head{display:flex;align-items:center;justify-content:space-between;font:700 22px 'Fraunces',Georgia,serif;color:var(--brown);margin-bottom:6px}
+.dr-head{display:flex;align-items:center;justify-content:space-between;font:700 22px 'Alegreya',Georgia,serif;color:var(--brown);margin-bottom:6px}
 .dr-x{border:0;background:var(--cream2);width:38px;height:38px;border-radius:50%;font-size:22px;color:var(--red)}
-.dr-item{text-align:left;background:#fff;border:1px solid var(--line);border-radius:12px;padding:13px 14px;font:700 15px 'Nunito Sans',sans-serif;color:var(--brown)}
+.dr-item{text-align:left;background:#fff;border:1px solid var(--line);border-radius:12px;padding:13px 14px;font:700 15px 'Alegreya Sans',sans-serif;color:var(--brown)}
 .dr-wa{margin-top:auto;text-align:center;background:#118c4f;color:#fff;border-radius:12px;padding:14px;font-weight:800;text-decoration:none}
 
 /* ===== Em breve, janelas (Como assar / Alergênicos), FAQ e depoimentos ===== */
 .soon{display:flex;flex-direction:column;gap:10px;margin-top:8px}
-.soonb{align-self:flex-start;background:var(--cream2);color:var(--gold-d);border:1px dashed var(--gold);border-radius:999px;padding:5px 12px;font:800 12px 'Nunito Sans',sans-serif;text-transform:uppercase;letter-spacing:.06em}
+.soonb{align-self:flex-start;background:var(--cream2);color:var(--gold-d);border:1px dashed var(--gold);border-radius:999px;padding:5px 12px;font:800 12px 'Alegreya Sans',sans-serif;text-transform:uppercase;letter-spacing:.06em}
 .btn.avise{background:#fff;color:var(--red);border:1.5px solid var(--red);height:44px;border-radius:12px;font-weight:800;width:100%}
 .infobtns{max-width:1100px;margin:8px auto 0;padding:0 16px;display:flex;gap:8px;flex-wrap:wrap}
-.infobtns button{flex:1 1 auto;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;font:800 13px 'Nunito Sans',sans-serif;color:var(--red)}
+.infobtns button{flex:1 1 auto;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;font:800 13px 'Alegreya Sans',sans-serif;color:var(--red)}
 .extsec{max-width:1100px;margin:28px auto 0;padding:0 16px;scroll-margin-top:calc(var(--stickh,120px) + var(--tbh))}
-.extsec h2{font:700 24px 'Fraunces',Georgia,serif;color:var(--brown);margin:0 0 12px}
+.extsec h2{font:700 24px 'Alegreya',Georgia,serif;color:var(--brown);margin:0 0 12px}
 .extsec details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px}
 .extsec summary{font-weight:800;color:var(--brown);cursor:pointer}
 .extsec details p{margin:8px 0 0;color:var(--brown2);line-height:1.45}
 .dep-track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
 .dep{flex:0 0 82%;max-width:360px;scroll-snap-align:start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:0}
-.dep p{margin:0 0 8px;font:italic 600 16px/1.4 'Fraunces',Georgia,serif;color:var(--brown)}
+.dep p{margin:0 0 8px;font:italic 600 16px/1.4 'Alegreya',Georgia,serif;color:var(--brown)}
 .dep-by{font-size:13px;color:var(--muted)}
 .btn-dep{display:inline-block;margin-top:10px;border:1.5px solid var(--red);color:var(--red);border-radius:999px;padding:10px 18px;font-weight:800;text-decoration:none}
 .mdl{position:fixed;inset:0;z-index:90;display:flex;align-items:flex-end;justify-content:center}
 .mdl[hidden]{display:none}
-.mdl-back{position:absolute;inset:0;background:#3b0a1099}
+.mdl-back{position:absolute;inset:0;background:#2a181099}
 .mdl-box{position:relative;background:var(--cream);width:100%;max-width:520px;max-height:86dvh;overflow:auto;border-radius:20px 20px 0 0;padding:18px 18px calc(22px + env(safe-area-inset-bottom))}
 @media(min-width:700px){.mdl{align-items:center}.mdl-box{border-radius:20px}}
-.mdl-head{display:flex;justify-content:space-between;align-items:center;font:700 22px 'Fraunces',Georgia,serif;color:var(--brown);margin-bottom:8px}
+.mdl-head{display:flex;justify-content:space-between;align-items:center;font:700 22px 'Alegreya',Georgia,serif;color:var(--brown);margin-bottom:8px}
 .mdl-body p{margin:8px 0;line-height:1.5;color:var(--brown2)}
 .mdl-it{display:flex;flex-direction:column;gap:2px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0}
 .mdl-it b{color:var(--brown)}
 .mdl-av{font-size:13px;color:var(--muted)}
 .dr-sep{height:1px;background:var(--line);margin:4px 0}
-.btn-share{display:block;width:100%;margin-top:14px;background:var(--red);color:#fff;border:0;border-radius:999px;padding:14px 18px;font:800 16px 'Nunito Sans',sans-serif}
+.btn-share{display:block;width:100%;margin-top:14px;background:var(--red);color:#fff;border:0;border-radius:999px;padding:14px 18px;font:800 16px 'Alegreya Sans',sans-serif}
 #catalog{scroll-margin-top:calc(var(--stickh,120px) + var(--tbh))}
 .card.destaque{border:2px solid var(--gold-l);box-shadow:0 4px 16px #b8860b33}
 .card.destaque .tagb{background:var(--gold-d)}
-.btn-more{background:none;border:0;color:var(--red);font:800 13px 'Nunito Sans',sans-serif;text-decoration:underline;text-underline-offset:3px;padding:6px 0 0;text-align:left}
+.btn-more{background:none;border:0;color:var(--red);font:800 13px 'Alegreya Sans',sans-serif;text-decoration:underline;text-underline-offset:3px;padding:6px 0 0;text-align:left}
 
 /* navegação entre as páginas do site */
 .dmnav{max-width:none;margin:0;padding:6px max(12px,calc((100vw - 1100px)/2)) 8px;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;background:var(--cream);position:sticky;top:var(--tbh,58px);z-index:39;border-bottom:1px solid var(--line)}
@@ -231,7 +231,7 @@ section.cat,.grp{scroll-margin-top:calc(var(--stickh,120px) + var(--tbh))}
 
 /* ===== frase de Minas e mascote Pingo ===== */
 .citbar{background:var(--brown);color:#f1e3c6;text-align:center;padding:9px 14px;font-size:14px;line-height:1.3;display:flex;gap:10px;justify-content:center;align-items:baseline;flex-wrap:wrap}
-.citbar span{font-family:'Fraunces',Georgia,serif;font-style:italic;font-weight:800;color:var(--gold-l);font-size:16px}
+.citbar span{font-family:'Alegreya',Georgia,serif;font-style:italic;font-weight:800;color:var(--gold-l);font-size:16px}
 .citbar em{font-style:normal;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:11px;opacity:.9}
 .pfab{position:fixed;right:12px;bottom:calc(150px + env(safe-area-inset-bottom));z-index:44;display:flex;align-items:flex-end;gap:8px}
 .pfab .bb{position:relative;background:#fffaf0;color:var(--brown);border:2px solid var(--brown);border-radius:16px 16px 4px 16px;padding:9px 13px;font-weight:800;font-size:13.5px;max-width:190px;line-height:1.25;box-shadow:0 10px 24px rgba(0,0,0,.18);margin-bottom:14px}

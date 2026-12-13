@@ -74,12 +74,12 @@ const ban = document.createElement('div');
 ban.className = 'banner';
 ban.innerHTML = B2B
   ? `<div class="in" id="banIn"><h1>Atacado para empresas e lojistas.</h1><p>${(document.body.dataset.hero || 'Pão de queijo mineiro congelado para revenda.').replace(/</g, '&lt;')}</p><button class="go" type="button" id="banGo">Ver todos os produtos</button></div>`
-  : `<div class="in" id="banIn"><h1>Pão de queijo mineiro de verdade.</h1><p>Muito queijo Minas artesanal. Respeito à receita e tradição.</p><button class="go" type="button" id="banGo">Ver todos os produtos</button></div>`;
+  : `<div class="in" id="banIn"><h1>Pão de queijo mineiro de verdade.</h1><p>Feito com queijo Minas artesanal. Do freezer pra air fryer em 15 a 20 minutos.</p><button class="go" type="button" id="banGo">Ver todos os produtos</button></div>`;
 top.after(ban);
 
 const promo = document.createElement('div');
 promo.className = 'promo';
-promo.innerHTML = `<div class="in" id="prIn"><b>Combos especiais</b><span>Uma seleção de sabores para cada momento.</span><button type="button" id="prGo">Ver todos os combos</button></div>`;
+promo.innerHTML = `<div class="in" id="prIn"><b>Combos</b><span>Pra mesa cheia, com desconto de quem leva junto.</span><button type="button" id="prGo">Ver os combos</button></div>`;
 $('#stick').after(promo);
 if (B2B) promo.style.display = 'none';
 
