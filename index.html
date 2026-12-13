@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#2a1810">
-<title>De Minas Pão de Queijaria | Pão de queijo mineiro congelado na Vila Carrão, São Paulo</title>
+<title>De Minas Pão de Queijaria | O autêntico pão de queijo mineiro, na Zona Leste de São Paulo</title>
 <meta name="description" content="Pão de queijo mineiro feito com queijo Minas artesanal, congelado para ir do freezer direto ao forno. Entrega de segunda a sábado na Zona Leste de São Paulo. Peça pelo WhatsApp.">
 <link rel="canonical" href="https://deminaspaodequeijaria.com.br/">
 <meta property="og:type" content="website">
@@ -102,6 +102,19 @@ p{margin:0}
 .pedidos{background:linear-gradient(var(--mostarda),var(--mostarda)) top/100% 6px no-repeat,var(--papel)}
 @media (min-width:900px){.pedidos{padding:104px 0}.lista li{grid-template-columns:140px 1fr;gap:28px}.lista img{width:140px;height:140px}.lista .preco{margin:0;font-size:20px}}
 
+/* momentos */
+.momentos{padding:72px 0;background:#fffaf0}
+.momentos ul{list-style:none;margin:36px 0 0;padding:0;display:grid;gap:0;border-top:2px solid var(--tangerina)}
+.momentos li{padding:22px 0;border-bottom:1px solid var(--linha)}
+.momentos h3{color:var(--cafe)}
+.momentos p{color:var(--suave);margin-top:6px;max-width:40ch}
+@media (min-width:900px){.momentos{padding:96px 0}.momentos ul{grid-template-columns:repeat(4,1fr);gap:32px;border-top:0}.momentos li{border-bottom:0;border-top:2px solid var(--tangerina);padding:22px 0 0}}
+
+/* fecho com o bordão */
+.fecho{background:var(--queijo);padding:72px 0;text-align:center}
+.fecho p{font:800 clamp(34px,6vw,64px)/1.05 var(--serif);color:var(--cafe);max-width:16ch;margin:0 auto}
+.fecho .btn{margin-top:28px}
+
 /* como pedir */
 .passos{background:var(--verde);color:#f3efe2;padding:72px 0}
 .passos h2,.passos h3{color:#f3efe2}
@@ -143,6 +156,7 @@ p{margin:0}
 
 /* rodapé */
 .rodape{background:var(--cafe);color:#d8c6a6;padding:64px 0 120px;font-size:16px}
+.rodape p{margin:4px 0}
 .rodape .wrap{display:grid;gap:32px}
 .rodape img{width:170px}
 .rodape h3{color:var(--creme);font-size:19px;margin-bottom:8px}
@@ -180,7 +194,7 @@ p{margin:0}
   <div class="wrap">
     <div>
       <h1>Pão de queijo mineiro de verdade, na sua casa.</h1>
-      <p class="lead">Feito com queijo Minas artesanal e congelado logo depois de pronto, para guardar o sabor. Vai do freezer direto pro forno: em 25 minutos tá na mesa.</p>
+      <p class="lead">Feito com queijo Minas artesanal e congelado logo depois de pronto, para guardar o sabor. Vai do freezer direto pra air fryer: em 15 a 20 minutos tá na mesa, quentinho.</p>
       <div class="acoes">
         <a class="btn btn-cafe" href="pao-de-queijo.html">Ver os pães de queijo</a>
         <a class="btn btn-linha" href="https://wa.me/5511940507018?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido.">Pedir pelo WhatsApp</a>
@@ -242,6 +256,18 @@ p{margin:0}
   </div>
 </section>
 
+<section class="momentos" aria-labelledby="t-momentos">
+  <div class="wrap">
+    <h2 id="t-momentos">Tem pão de queijo pra cada hora</h2>
+    <ul>
+      <li><h3>Café da manhã</h3><p>Coloca na air fryer enquanto passa o café. Quando o café fica pronto, ele também.</p></li>
+      <li><h3>Visita chegando</h3><p>Sempre tem um pacote no freezer. Em 20 minutos a casa inteira cheira a Minas.</p></li>
+      <li><h3>Ceia e festas</h3><p>Coquetel pra beliscar e recheados de goiabada e doce de leite pra sobremesa.</p></li>
+      <li><h3>Lancheira</h3><p>Assa de manhã, embrulha no guardanapo e vai quentinho pra escola.</p></li>
+    </ul>
+  </div>
+</section>
+
 <section class="passos" aria-labelledby="t-passos">
   <div class="wrap">
     <h2 id="t-passos">Como pedir</h2>
@@ -288,6 +314,13 @@ p{margin:0}
       <p>Padarias, lanchonetes, cafés e mercados da Zona Leste. Pedido mínimo de R$ 300 e frete grátis na região.</p>
       <span>Quero ser cliente de atacado</span>
     </a>
+  </div>
+</section>
+
+<section class="fecho" aria-label="Fazer pedido">
+  <div class="wrap">
+    <p>O autêntico pão de queijo mineiro.</p>
+    <a class="btn btn-cafe" href="https://wa.me/5511940507018?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido.">Pedir pelo WhatsApp</a>
   </div>
 </section>
 
