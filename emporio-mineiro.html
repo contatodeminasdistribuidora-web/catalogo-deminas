@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#3e1a0a">
-<title>Empório Mineiro — queijos, doces, mel e muito mais | De Minas Pão de Queijaria</title>
+<title>Empório Mineiro: queijo Minas artesanal, doces e mel na Vila Carrão | De Minas</title>
 <meta name="description" content="Empório Mineiro, o catálogo completo da De Minas Pão de Queijaria: queijos mineiros, doces, mel, mercearia e pães de queijo. Monte seu pedido e envie pelo WhatsApp.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Bakery","name":"De Minas Pão de Queijaria","url":"https://deminaspaodequeijaria.com.br/emporio-mineiro.html","image":"https://deminaspaodequeijaria.com.br/logo.png","telephone":"+5511986975803","address":{"@type":"PostalAddress","streetAddress":"Rua Engenheiro Pegado, 332","addressLocality":"São Paulo","addressRegion":"SP","addressCountry":"BR"},"servesCuisine":"Mineira"}</script>
 <link rel="canonical" href="https://deminaspaodequeijaria.com.br/emporio-mineiro.html">
@@ -412,7 +412,7 @@ function cardHTML(p, fx) {
   const photo = p.foto
     ? `<button class="ph" type="button" data-act="zoom" data-pid="${esc(p.id)}" aria-label="Ampliar foto: ${esc(p.nome)}"><img src="${esc(p.foto)}" alt="${esc(p.nome)}" loading="lazy" decoding="async"></button>`
     : `<div class="ph empty" aria-hidden="true">${ROOF}</div>`;
-  const badges = (off ? '<span class="badge off">Indisponível</span>' : '') + (p.consultarEstoque && !off ? '<span class="badge">Consultar estoque</span>' : '');
+  const badges = (off ? '<span class="badge off">Indisponível</span>' : '') + (p.consultarEstoque && !off ? '<span class="badge">Confirmamos no WhatsApp</span>' : '');
   const admin = S.admin ? `<div class="admin-actions"><button class="btn sm ghost" type="button" data-act="edit" data-pid="${esc(p.id)}">Editar</button><label><input type="checkbox" data-act="avail" data-pid="${esc(p.id)}" ${off ? '' : 'checked'}> Disponível</label></div>` : '';
   return `<article class="card ${off ? 'off' : ''}${fx && fx.destaque ? ' destaque' : ''}" data-pid="${esc(p.id)}"${fx && fx.selo ? ` data-selo="${esc(fx.selo)}"` : ''}>${photo}<div class="cbody"><h3 class="nm">${esc(fx && fx.titulo ? fx.titulo : p.nome)}</h3>${p.codigo ? `<div class="cod">Cód. ${esc(p.codigo)}</div>` : ''}${p.descricao ? `<p class="desc">${esc(p.descricao)}</p>` : ''}${badges ? '<div>' + badges + '</div>' : ''}${p.emBreve ? `<div class="soon"><span class="soonb">Em breve</span><button class="btn avise" type="button" data-act="avise" data-pid="${esc(p.id)}">Avise-me</button></div>` : p.opcoes.map((o, i) => (!fx || fx.only === undefined || fx.only === i) ? optHTML(p, o, i) : '').join('') + (fx && fx.mais ? '<button type="button" class="btn-more" data-act="goto" data-g="' + esc(p.grupo || '') + '">Ver outros tamanhos</button>' : '')}${hasKg([p]) ? '<p class="kgnote">Valor final após a pesagem</p>' : ''}${admin}</div></article>`;
 }

@@ -57,7 +57,7 @@ p{margin:0}
 .topo{position:sticky;top:0;z-index:20;background:rgba(251,246,236,.96);backdrop-filter:saturate(1.2) blur(6px);border-bottom:1px solid var(--linha)}
 .topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
 .topo .marca img{width:150px}
-.topo nav{display:none;gap:28px;font-weight:500}
+.topo nav{display:none;gap:22px;font-weight:500;font-size:15px}
 .topo nav a{text-decoration:none;color:var(--suave)}.topo nav a:hover{color:var(--cafe)}
 .topo .btn{min-height:44px;padding:0 16px;font-size:16px}
 @media (min-width:900px){.topo nav{display:flex}.topo .marca img{width:180px}}
@@ -167,6 +167,8 @@ p{margin:0}
 /* Pingo do WhatsApp */
 .pingo{position:fixed;right:16px;bottom:16px;z-index:30;width:64px;height:64px;border-radius:50%;background:#fff;box-shadow:0 6px 18px rgba(42,24,16,.28);border:3px solid var(--wa);overflow:hidden}
 .pingo img{width:100%;height:100%;object-fit:cover}
+.duvidas{padding:72px 0;background:var(--creme,#faf4e6)}.duvidas h2{margin:0 0 24px}.duvidas details{border-top:1px solid rgba(42,24,16,.15);padding:18px 0}.duvidas details:last-of-type{border-bottom:1px solid rgba(42,24,16,.15)}.duvidas summary{cursor:pointer;font-weight:700;font-size:18px;list-style-position:inside}.duvidas details p{margin:12px 0 0;max-width:68ch}
+@media (min-width:900px){.duvidas{padding:96px 0}}
 </style>
 </head>
 <body>
@@ -176,10 +178,12 @@ p{margin:0}
   <div class="wrap">
     <a class="marca" href="./" aria-label="De Minas Pão de Queijaria, início"><img src="logo.png" alt="De Minas Pão de Queijaria" width="720" height="210"></a>
     <nav aria-label="Principal">
-      <a href="pao-de-queijo.html">Pães de queijo</a>
+      <a href="pao-de-queijo.html">Pão de queijo</a>
       <a href="emporio-mineiro.html">Empório Mineiro</a>
-      <a href="atacado.html">Atacado</a>
+      <a href="como-assar.html">Como assar</a>
+      <a href="conheca-minas.html">Conheça Minas</a>
       <a href="nossa-historia.html">Nossa história</a>
+      <a href="atacado.html">Atacado</a>
     </nav>
     <a class="btn btn-wa" href="https://wa.me/5511940507018?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." aria-label="Fazer pedido pelo WhatsApp">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.4Z"/></svg>
@@ -199,7 +203,7 @@ p{margin:0}
         <a class="btn btn-cafe" href="pao-de-queijo.html">Ver os pães de queijo</a>
         <a class="btn btn-linha" href="https://wa.me/5511940507018?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido.">Pedir pelo WhatsApp</a>
       </div>
-      <p class="entrega">Entregamos de segunda a sábado, até as 20h, na Vila Carrão e em toda a região.</p>
+      <p class="entrega">Entregamos de segunda a sábado, até as 20h, na Vila Carrão e em toda a região. Taxa de R$ 6 a R$ 12, conforme o bairro. <a href="#entrega">Ver bairros</a></p>
     </div>
     <figure><img src="banner-2.jpg" alt="Assadeira de pães de queijo dourados saindo do forno, ao lado de um copo de café coado" width="1312" height="816" fetchpriority="high"></figure>
   </div>
@@ -280,10 +284,10 @@ p{margin:0}
   </div>
 </section>
 
-<section class="bairros" aria-labelledby="t-bairros">
+<section class="bairros" id="entrega" aria-labelledby="t-bairros">
   <div class="wrap">
     <h2 id="t-bairros">Onde a gente entrega</h2>
-    <p class="intro">Saímos da Vila Carrão de segunda a sábado. Se o seu bairro não está aqui, chama no WhatsApp que a gente vê um jeito.</p>
+    <p class="intro">Saímos da Vila Carrão de segunda a sábado, até as 20h. A taxa de entrega vai de R$ 6 a R$ 12, conforme a distância do bairro. Se o seu bairro não está aqui, chama no WhatsApp que a gente vê um jeito.</p>
     <ul><li>Vila Carrão</li><li>Chácara Califórnia</li><li>Vila Matilde</li><li>Vila Formosa</li><li>Vila Gomes Cardim</li><li>Vila Nova Manchester</li><li>Vila Santa Isabel</li><li>Tatuapé</li><li>Penha</li><li>Vila Invernada</li><li>Parque São Jorge</li><li>Vila Diva</li><li>Vila Regente Feijó</li><li>Anália Franco</li><li>Água Rasa</li><li>Belém</li><li>Vila Prudente</li><li>Parque São Lucas</li><li>Vila Alpina</li><li>Vila Bertioga</li><li>Vila Ema</li><li>Jardim Novo Carrão</li><li>Vila Zelina</li><li>Mooca</li><li>Jardim Grimaldi</li></ul>
   </div>
 </section>
@@ -317,6 +321,18 @@ p{margin:0}
   </div>
 </section>
 
+<section class="duvidas" id="duvidas" aria-labelledby="t-duvidas">
+  <div class="wrap">
+    <h2 id="t-duvidas">Dúvidas</h2>
+    <details><summary>Como eu faço o pedido?</summary><p>Escolha os produtos no <a href="pao-de-queijo.html">catálogo</a> e envie o pedido pelo WhatsApp. Se preferir, chama direto no <a href="https://wa.me/5511940507018?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido.">(11) 94050-7018</a> e escreve o que quer.</p></details>
+    <details><summary>Quando e onde vocês entregam?</summary><p>De segunda a sábado, até as 20h, saindo da Vila Carrão para os bairros da Zona Leste. A taxa vai de R$ 6 a R$ 12, conforme o bairro. <a href="#entrega">Ver a lista de bairros</a>.</p></details>
+    <details><summary>Quais são as formas de pagamento?</summary><p>PIX, cartão de débito, cartão de crédito e dinheiro. Se for pagar em dinheiro, avisa se precisa de troco.</p></details>
+    <details><summary>Como eu asso o pão de queijo congelado?</summary><p>Direto do freezer, sem descongelar. Na air fryer fica pronto em 15 a 20 minutos. <a href="como-assar.html">Veja o passo a passo para forno e air fryer</a>.</p></details>
+    <details><summary>Quanto tempo ele dura no freezer?</summary><p>Até 4 meses, sem conservante. A validade vem só do congelamento rápido.</p></details>
+    <details><summary>Tenho padaria, lanchonete ou mercado. Vocês vendem no atacado?</summary><p>Sim. Pedido mínimo de R$ 300 e frete grátis na Zona Leste. Faça o cadastro na página do <a href="atacado.html">Atacado</a> ou chama no WhatsApp do atacado, <a href="https://wa.me/5511986975803?text=Ol%C3%A1!%20Tenho%20interesse%20no%20atacado%20da%20De%20Minas.">(11) 98697-5803</a>.</p></details>
+  </div>
+</section>
+
 <section class="fecho" aria-label="Fazer pedido">
   <div class="wrap">
     <p>O autêntico pão de queijo mineiro.</p>
@@ -333,9 +349,9 @@ p{margin:0}
       <p style="margin-top:14px">O autêntico pão de queijo mineiro.</p>
     </div>
     <div>
-      <h3>Pedidos</h3>
-      <p>WhatsApp <a href="https://wa.me/5511940507018">(11) 94050-7018</a></p>
-      <p>Atacado <a href="https://wa.me/5511986975803">(11) 98697-5803</a></p>
+      <h3>WhatsApp</h3>
+      <p>Pedidos para sua casa <a href="https://wa.me/5511940507018">(11) 94050-7018</a></p>
+      <p>Atacado e atendimento <a href="https://wa.me/5511986975803">(11) 98697-5803</a></p>
       <p>Instagram <a href="https://www.instagram.com/deminas.paodequeijaria/">@deminas.paodequeijaria</a></p>
     </div>
     <div>
@@ -345,10 +361,13 @@ p{margin:0}
     </div>
     <div>
       <h3>No site</h3>
-      <p><a href="pao-de-queijo.html">Pães de queijo</a></p>
+      <p><a href="pao-de-queijo.html">Pão de queijo</a></p>
+      <p><a href="emporio-mineiro.html">Empório Mineiro</a></p>
       <p><a href="como-assar.html">Como assar</a></p>
       <p><a href="conheca-minas.html">Conheça Minas</a></p>
       <p><a href="nossa-historia.html">Nossa história</a></p>
+      <p><a href="atacado.html">Atacado</a></p>
+      <p><a href="#duvidas">Dúvidas</a></p>
     </div>
     <p class="legal">De Minas Distribuidora Ltda, CNPJ 70.065.785/0001-66</p>
   </div>
